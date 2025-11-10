@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>タスク管理アプリ</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📝 タスク管理</h1>
+        </header>
+        
+        <main>
+            <section class="add-task-section">
+                <h2>新しいタスクを追加</h2>
+                <form id="addTaskForm">
+                    <input type="text" id="taskTitle" placeholder="タスクのタイトル" required>
+                    <input type="text" id="taskDescription" placeholder="説明（オプション）">
+                    <select id="taskPriority">
+                        <option value="low">低</option>
+                        <option value="medium" selected>中</option>
+                        <option value="high">高</option>
+                    </select>
+                    <button type="submit">追加</button>
+                </form>
+            </section>
+            
+            <section class="filter-section">
+                <button class="filter-btn active" data-filter="all">すべて</button>
+                <button class="filter-btn" data-filter="active">未完了</button>
+                <button class="filter-btn" data-filter="completed">完了済み</button>
+            </section>
+            
+            <section class="tasks-section">
+                <div id="tasksList"></div>
+            </section>
+        </main>
+    </div>
+    
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

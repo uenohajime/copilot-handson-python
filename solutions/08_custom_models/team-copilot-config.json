@@ -1,0 +1,25 @@
+{
+  "defaultModel": "gpt-4",
+  "modelsByTask": {
+    "code_generation": "gpt-4",
+    "refactoring": "gpt-3.5",
+    "documentation": "claude",
+    "security_review": "custom-security-model"
+  },
+  "costLimit": {
+    "daily": 100,
+    "monthly": 2000
+  },
+  "guidelines": {
+    "use_gpt4_when": [
+      "複雑なアーキテクチャ設計",
+      "高度なリファクタリング",
+      "セキュリティクリティカルなコード"
+    ],
+    "use_gpt35_when": [
+      "シンプルなコード生成",
+      "基本的なリファクタリング",
+      "日常的なタスク"
+    ]
+  }
+}
